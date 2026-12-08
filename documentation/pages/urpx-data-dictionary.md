@@ -165,7 +165,7 @@ The Utility Rate Plan Exchange (URPX) Data Dictionary provides comprehensive doc
 | <a id="hasRatePlan" href="/ns/ontology/hasRatePlan" target="_blank" rel="noopener">`urpx:hasRatePlan`</a> | Object | 0..* | [`RatePlan`](#RatePlan) | Links an exchange package to a rate plan it carries. |
 | <a id="hasRatePlanModifier" href="/ns/ontology/hasRatePlanModifier" target="_blank" rel="noopener">`urpx:hasRatePlanModifier`</a> | Object | 0..* | [`RatePlanModifier`](#RatePlanModifier) | Links an exchange package to a rate plan modifier it carries. |
 | <a id="name" href="/ns/ontology/name" target="_blank" rel="noopener">`urpx:name`</a> | Datatype | 0..1 | `xsd:string` | The name of the item |
-| <a id="packages" href="/ns/ontology/packages" target="_blank" rel="noopener">`urpx:packages`</a> | Object | 0..* | [`RatePlan`](#RatePlan) or [`RatePlanModifier`](#RatePlanModifier) or [`RatePlanVersion`](#RatePlanVersion) or [`RatePlanModifierVersion`](#RatePlanModifierVersion) or [`PricingModel`](#PricingModel) or [`TariffFiling`](#TariffFiling) or [`SourcePublication`](#SourcePublication) | A unit of URPX content carried by this exchange package. |
+| <a id="packages" href="/ns/ontology/packages" target="_blank" rel="noopener">`urpx:packages`</a> | Object | 0..* | [`RatePlan`](#RatePlan) or [`RatePlanModifier`](#RatePlanModifier) or [`RatePlanVersion`](#RatePlanVersion) or [`RatePlanModifierVersion`](#RatePlanModifierVersion) or [`PricingModel`](#PricingModel) or [`TariffFiling`](#TariffFiling) or [`SourcePublication`](#SourcePublication) or [`ScenarioCostModel`](#ScenarioCostModel) | A unit of URPX content carried by this exchange package. |
 | <a id="priceCurrency" href="/ns/ontology/priceCurrency" target="_blank" rel="noopener">`urpx:priceCurrency`</a> | Datatype | 0..1 | `xsd:string` | ISO 4217 three-letter currency code |
 | <a id="publicationPlatform" href="/ns/ontology/publicationPlatform" target="_blank" rel="noopener">`urpx:publicationPlatform`</a> | Datatype | 0..1 | `xsd:string` | Name of the software platform or tool used to produce or assemble this URPX exchange package, distinct from the organization that operates it and from the package's official publisher (urpx:publishedBy). |
 | <a id="publishedBy" href="/ns/ontology/publishedBy" target="_blank" rel="noopener">`urpx:publishedBy`</a> | Object | 0..1 | [`Organization`](#Organization) | Organization that published this pricing model, tariff filing, source publication, or URPX exchange package. |
@@ -2028,10 +2028,14 @@ while preserving original designations.
 
 | Property | Type | Cardinality | Range | Description |
 |----------|------|-------------|-------|-------------|
-| <a id="consumesVersion" href="/ns/ontology/consumesVersion" target="_blank" rel="noopener">`urpx:consumesVersion`</a> | Object | 0..* | [`RatePlanVersion`](#RatePlanVersion) | The RatePlanVersion a ScenarioCostModel consumes for a prospect quote (future-window cost computation). |
+| <a id="consumesModifierVersion" href="/ns/ontology/consumesModifierVersion" target="_blank" rel="noopener">`urpx:consumesModifierVersion`</a> | Object | 0..* | [`RatePlanModifierVersion`](#RatePlanModifierVersion) | A RatePlanModifierVersion a ScenarioCostModel applies to the RatePlanVersion it consumes. |
+| <a id="consumesVersion" href="/ns/ontology/consumesVersion" target="_blank" rel="noopener">`urpx:consumesVersion`</a> | Object | 0..1 | [`RatePlanVersion`](#RatePlanVersion) | The RatePlanVersion a ScenarioCostModel prices. |
+| <a href="/ns/ontology/description" target="_blank" rel="noopener">`urpx:description`</a> | Datatype | 0..1 | `xsd:string` | Detailed description of the item |
 | <a id="forScenario" href="/ns/ontology/forScenario" target="_blank" rel="noopener">`urpx:forScenario`</a> | Object | 0..1 | [`Scenario`](#Scenario) | The Scenario a ScenarioCostModel computes for. |
 | <a href="/ns/ontology/hasCoverageClaim" target="_blank" rel="noopener">`urpx:hasCoverageClaim`</a> | Object | 0..* | [`CoverageClaim`](#CoverageClaim) | Optional by design: a scenario cost model may pre-date any coverage evaluation. Distinct from the derived snapshots, where a coverage claim is required. |
+| <a href="/ns/ontology/name" target="_blank" rel="noopener">`urpx:name`</a> | Datatype | 0..1 | `xsd:string` | The name of the item |
 | <a id="producesResult" href="/ns/ontology/producesResult" target="_blank" rel="noopener">`urpx:producesResult`</a> | Object | 0..1 | [`ScenarioCostResult`](#ScenarioCostResult) | Links a ScenarioCostModel to the ScenarioCostResult it produces. |
+| <a id="selectsProfileAlternative" href="/ns/ontology/selectsProfileAlternative" target="_blank" rel="noopener">`urpx:selectsProfileAlternative`</a> | Object | 0..* | [`ProfileAlternative`](#ProfileAlternative) | The ProfileAlternative a ScenarioCostModel selects in an alternative dimension left open by the versions it consumes. |
 
 ---
 
