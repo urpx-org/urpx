@@ -3062,6 +3062,7 @@ Properties the vocabulary declares that no class shape above lists, either becau
 |-------|-------------|
 | <a id="actualDateObservance" href="/ns/ontology/actualDateObservance" target="_blank" rel="noopener">`urpx:actualDateObservance`</a> | Holiday observed on the actual calendar date regardless of day of week |
 | <a id="fridayIfWeekendObservance" href="/ns/ontology/fridayIfWeekendObservance" target="_blank" rel="noopener">`urpx:fridayIfWeekendObservance`</a> | Holiday observed on preceding Friday if it falls on weekend |
+| <a id="mondayIfSundayObservance" href="/ns/ontology/mondayIfSundayObservance" target="_blank" rel="noopener">`urpx:mondayIfSundayObservance`</a> | Holiday observed on following Monday if it falls on Sunday, and on the actual date if it falls on Saturday |
 | <a id="mondayIfWeekendObservance" href="/ns/ontology/mondayIfWeekendObservance" target="_blank" rel="noopener">`urpx:mondayIfWeekendObservance`</a> | Holiday observed on following Monday if it falls on weekend |
 | <a id="nearestWeekdayObservance" href="/ns/ontology/nearestWeekdayObservance" target="_blank" rel="noopener">`urpx:nearestWeekdayObservance`</a> | Holiday observed on nearest weekday (Friday if Saturday, Monday if Sunday) |
 
